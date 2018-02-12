@@ -3,6 +3,7 @@
 ### Material
 * Model#
 * Description
+* Remarks
 * Manufacturer
 * Purchase History (P.O.s and Quotes, Catalog Pricing?)
 
@@ -12,6 +13,13 @@
 * Unit Cost
 * Date
 * Reference (Link to file? Screenshot?)
+
+### Assembly
+* Name
+* Description
+* Remarks
+* Materials
+* Purchase History
 
 ## Search Database
 
